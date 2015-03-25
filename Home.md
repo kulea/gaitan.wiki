@@ -7,6 +7,7 @@
 1. Créer un répertoire de stockage des données : ~/Documents/data/kinect/essai1
 2. Brancher la kinect et les encoder sur les ports usb du pc
 3. Acquisition 
+
    1.Dans un terminal lancer l'acquisition kinect ./bin/kinectAcquire ~/Documents/data/kinect/essai1/ 
    2.Dans un autre terminal lancer l'aquisition encoder simultanément à celle de la kinect ./bin/encoderAcquire ~/Documents/data/encoder/essai1/
 
